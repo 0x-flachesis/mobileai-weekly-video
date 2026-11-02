@@ -1,0 +1,57 @@
+{
+  "week": "2026-W45",
+  "video": "output/weekly-2026-W45.mp4",
+  "durationSec": 38.187,
+  "fps": 30,
+  "checks": [
+    {
+      "name": "video-exists",
+      "pass": true,
+      "detail": "h264 1920x1080"
+    },
+    {
+      "name": "resolution",
+      "pass": true,
+      "detail": "1920x1080"
+    },
+    {
+      "name": "codec-h264",
+      "pass": true,
+      "detail": "h264"
+    },
+    {
+      "name": "fps-30",
+      "pass": true,
+      "detail": "30.00fps"
+    },
+    {
+      "name": "has-audio",
+      "pass": true,
+      "detail": "aac"
+    },
+    {
+      "name": "duration-min",
+      "pass": true,
+      "detail": "38.2s"
+    },
+    {
+      "name": "duration-max",
+      "pass": true,
+      "detail": "38.2s"
+    },
+    {
+      "name": "duration-matches-storyboard",
+      "pass": true,
+      "detail": "mp4 38.2s vs storyboard 38.2s"
+    }
+  ],
+  "failedCount": 0,
+  "qaFrames": [
+    "out/qa/2026-W45/frame-00-0032.png",
+    "out/qa/2026-W45/frame-00-0114.png",
+    "out/qa/2026-W45/frame-01-0321.png",
+    "out/qa/2026-W45/frame-01-0713.png",
+    "out/qa/2026-W45/frame-02-0988.png",
+    "out/qa/2026-W45/frame-02-1086.png"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "week": "2026-W45",
+  "dateISO": "2026-11-02",
+  "dateLabel": "10/26 – 11/02",
+  "windowStartISO": "2026-10-26T07:01:18.462Z",
+  "windowEndISO": "2026-11-02T07:01:18.462Z",
+  "feedUrl": "https://mobileai.net/feed/",
+  "articles": [
+    {
+      "guid": "https://mobileai.net/?p=123193",
+      "title": "CleanYourTV 手機 APP 搜不到電視、無法連線怎麼辦？改用 AI Agent 幫 Chromecast 4K、小米盒子、安博盒子去廣告與極簡化實測教學！",
+      "link": "https://mobileai.net/2026/10/28/cleanyourtv-ai/",
+      "publishedISO": "2026-10-28T13:53:12.000Z",
+      "author": "Leo",
+      "categories": [
+        "軟體・APP",
+        "CleanYourTV"
+      ],
+      "excerpt": "之前分享這篇文章的時候『受夠智慧電視滿版廣告又卡頓嗎？CleanYourTV 手機版 APK 實測教學：免電腦 […]\n這篇文章 CleanYourTV 手機 APP 搜不到電視、無法連線怎麼辦？改用 AI Agent 幫 Chromecast 4K、小米盒子、安博盒子去廣告與極簡化實測教學！ 最早出現於 傳說中的挨踢部門。",
+      "contentText": "之前分享這篇文章的時候『受夠智慧電視滿版廣告又卡頓嗎？CleanYourTV 手機版 APK 實測教學：免電腦、免 Root、免訂閱 AI，一鍵把 Android TV 變成極簡 Apple TV 風格！』，就有很多網友回報 Chromecast with Google TV 4K 無法連接使用，今天抽空把手邊的 Chromecast with Google TV 4K 拿出來測試終於知道原因出在哪了！Chromecast with Google TV 4K 雖然可以啟用『開發人員』、『USB 偵錯』、『無線偵錯』這三個選項，但無線偵錯的『通訊埠』無法自訂並每次都會亂數開啟，導致無法使用 CleanYourTV APK 來進行優化，因為 APP 走固定的通訊埠（5555），目前 APP 尚未開放使用者自訂 IP 與 Port 資訊，所以無法利用 APP 來對 Chromecast with Google TV 4K 進行優化設定。這也是很多電視與手機裝 APP之後都在同一個網路環境下而無法連線的主因，在這情況下如果還想利用 CleanYourTV 來優化 Android TV、Android 盒子的話那就只能派出 AI 來協助處理了，今天就來教大家如何使用 AI 與 CleanYourTV 來優化您家的電視與小米盒子、安博盒子、投影機等相關影音播放盒… Chromecast with Google TV 4K USB 偵錯開啟教學與連線方式 ▼其實大多數的 Android TV 開啟 USB 偵錯的方式大多都雷同，因此不論您是哪台電視都可參考這方式開啟，先到『設定』當中找到『系統』再進入『關於』找到『Android TV 作業系統版本』連點七下，就可以啟用『開發人員選項』 ▼切換到『系統』進入『開發人員』項目之後 把 『USB 偵錯』打開 接著把『無線偵錯』或是『WiFi 偵錯』打開 此時讓電腦與電視連線的方式有兩種，一種是『使用配對碼配得裝置』 另外一種是使用 IP 連線 至於要用哪種連線方式，就看您的 AI Agent 需要哪種連線資訊囉！到此您已經學會如何把 Android TV、Android 盒子開啟 USB 偵錯與無線偵錯，接下來就準備連線。 CleanYourTV AI Agent 專案 軟體名稱：CleanYourTV 官方網站： 實測環境：Chromecast with Google TV 4K 注意事項：需要您有訂閱的 AI Agent 才能處理，免費版無法執行。 利用 AI Agent 與 CleanYourTV 來優化 Android TV ▼此時就找您有付費訂閱的 AI Agent 把下面的指令複製下來，把 IP 換成您家 Android TV、小米盒子、投影機的 IP，然後貼到 AI Agent 上即可 Code全選複製根據這個專案 幫我連到 10.10.10.106 這台 Chromecast with android tv 4k 進行優化 ▼接著 AI Agent 就會嘗試與您的電視或是 Android 盒子連線，此時需要您提供連線資訊，這時候回到上個步驟提供『配對碼』或通訊埠資訊即可。 ▼連線成功之後 AI Agent 就會開始根據專案來進行優化，由於每台電視的限制不太一樣，CleanYourTV 專案會針對不同電視、盒子進行不同程度的優化，例如 Chromecast with Google TV 4K 就有手機投影功能的衝突，因此會在優化的過程中加以詢問，相對的您的 Android TV 或是老舊的小米盒子、Android 播放盒也有不同程度的限制，這些過程就看 AI Agent 如何幫你找出問題來讓您修正了，此時 AI Agent 會按照步驟一步一步操作，只要耐心配合整個過程約20-30分鐘就可以完成優化！如果想要利用 AI Agent 來增加什麼額外的功能也可以在完成優化之後繼續跟 AI Agent 討論，例如增加自己喜歡的桌面背景圖片，或是加入各種動畫，還有看到網友連天氣、地震資訊都可透過 AI Agent 來達到目的，就看您有什麼想法囉！ ▼完成之後 Chromecast with Google TV 4K 優化完之後操作起來就更加順暢啦…. 常見問題 Q&A Q：Chromecast with Google TV 4K 為何經過 CleanYourTV 優化過之後手機無法投影到電視上？ 這是因為 Chromecast with Google TV 4K 內建的原生桌面系統與手機投影功能是綁定在一起的，可能您在利用 CleanYourTV 優化的時候選擇了『完整接管 CleanYourTV 主畫面』導致，解決方式就是重新執行優化利用 AI 把此功能增加回來指令如下即可加回此功能，由於保留了原本的桌面系統，因此在開機的時候會看到原本的桌面然後才會跳轉到 CleanYourTV 的簡潔桌面，這屬於正常現象！這是保留兩者完整的功能的最佳折衷方案，除非您不會用到手機投影功能就可以完全捨棄啦！ Code全選複製根據這個專案 幫我連到 10.10.10.106 這台 Chromecast with Google TV 4K 幫我保留 Chromecast 投放功能並安裝 CleanYourTV 以 Home 按鍵轉送（原廠主畫面仍是預設） Q：CleanYourTV 桌面系統該如何設定？應用程式又該如何調整順序？ 利用電視遙控器選擇到『設定』之後，長按『OK』或是『確認』按鈕就會跳出選單，各位就可以按照自己的需求來進行微調囉！ Q：CleanYourTV APP 的原理是什麼？ CleanYourTV 這個開源專案優化電視的原理就是透過 ADB 指令來把各大品牌電視的 Android TV 內建各種廣告機制、或是拖累桌面系統速度的這些資源給『停用』，並非移除，所以當有問題的時候可以透過 APP 來進行還原，當然也不會移除原本就安裝好的軟體，之前是要透過 AI 搭配 CleanYourTV 專案來消耗 AI 算力與時間來進行優化，現在用 APP 就免算力免花時間，達到一鍵優化的目的。 Q：三星、LG 電視可用嗎？ CleanYourTV 在 2026.10.28 的時候更新了 3.1 版本正式支援 Samsung 與 LG 的電視，至於如何操作因為手邊沒有這兩個品牌電視因此無法實測，大家可以參考上面的做法利用 AI Agent 套用此專案來進行操作。 Q：之前安裝的 APP 會因為優化而消失嗎？ 不會，CleanYourTV 只針對系統優化停用，並不會移除自行安裝的 APP Code全選複製根據這個專案 幫我連到 10.10.10.106 這台 Chromecast with android tv 4k 進行優化 Q：Chromecast with Google TV 4K 為何經過 CleanYourTV 優化過之後手機無法投影到電視上？ 這是因為 Chromecast with Google TV 4K 內建的原生桌面系統與手機投影功能是綁定在一起的，可能您在利用 CleanYourTV 優化的時候選擇了『完整接管 CleanYourTV 主畫面』導致，解決方式就是重新執行優化利用 AI 把此功能增加回來指令如下即可加回此功能，由於保留了原本的桌面系統，因此在開機的時候會看到原本的桌面然後才會跳轉到 CleanYourTV 的簡潔桌面，這屬於正常現象！這是保留兩者完整的功能的最佳折衷方案，除非您不會用到手機投影功能就可以完全捨棄啦！ Code全選複製根據這個專案 幫我連到 10.10.10.106 這台 Chromecast with Google TV 4K 幫我保留 Chromecast 投放功能並安裝 CleanYourTV 以 Home 按鍵轉送（原廠主畫面仍是預設） Q：CleanYourTV 桌面系統該如何設定？應用程式又該如何調整順序？ 利用電視遙控器選擇到『設定』之後，長按『OK』或是『確認』按鈕就會跳出選單，各位就可以按照自己的需求來進行微調囉！ Q：CleanYourTV APP 的原理是什麼？ CleanYourTV 這個開源專案優化電視的原理就是透過 ADB 指令來把各大品牌電視的 Android TV 內建各種廣告機制、或是拖累桌面系統速度的這些資源給『停用』，並非移除，所以當有問題的時候可以透過 APP 來進行還原，當然也不會移除原本就安裝好的軟體，之前是要透過 AI 搭配 CleanYourTV 專案來消耗 AI 算力與時間來進行優化，現在用 APP 就免算力免花時間，達到一鍵優化的目的。 Q：三星、LG 電視可用嗎？ CleanYourTV 在 2026.10.28 的時候更新了 3.1 版本正式支援 Samsung 與 LG 的電視，至於如何操作因為手邊沒有這兩個品牌電視因此無法實測，大家可以參考上面的做法利用 AI Agent 套用此專案來進行操作。 Q：之前安裝的 APP 會因為優化而消失嗎？ 不會，CleanYourTV 只針對系統優化停用，並不會移除自行安裝的 APP",
+      "imageUrl": "https://mobileai.net/wp-content/uploads/2026/10/img10-1.jpg",
+      "localImage": "assets/2026-W45/img/img-01.jpg"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "week": "2026-W45",
+  "dateLabel": "10/26 – 11/02",
+  "intro": "mobileai 週報：AI Agent 教你替電視去廣告",
+  "outro": "完整教學請上 mobileai.net，別忘了訂閱每週更新",
+  "articles": [
+    {
+      "guid": "https://mobileai.net/?p=123193",
+      "title": "CleanYourTV 手機 APP 搜不到電視、無法連線怎麼辦？改用 AI Agent 幫 Chromecast 4K、小米盒子、安博盒子去廣告與極簡化實測教學！",
+      "link": "https://mobileai.net/2026/10/28/cleanyourtv-ai/",
+      "publishedISO": "2026-10-28T13:53:12.000Z",
+      "localImage": "assets/2026-W45/img/img-01.jpg",
+      "copy": {
+        "shortHeadline": "電視盒子AI去廣告教學",
+        "narration": "CleanYourTV搜不到電視，無線偵錯埠號會亂跳導致無法連線。改用付費AI Agent協助，先在電視開啟開發人員與USB偵錯，取得IP或配對碼交給AI，它就能連線幫電視盒子去廣告並簡化介面，優化約需20到30分鐘，完成後操作更順暢，還能加入自訂功能。",
+        "tag": "AI工具"
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 2,
+  "week": "2026-W45",
+  "dateISO": "2026-11-02",
+  "dateLabel": "10/26 – 11/02",
+  "title": "mobileai 週報 2026-W45",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalFrames": 1145,
+  "bgm": {
+    "src": "bgm/bgm-uplift-110.mp3",
+    "volume": 0.34,
+    "bpm": 110,
+    "fadeOutFrames": 60
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "from": 0,
+      "duration": 164,
+      "title": "mobileai 週報",
+      "dateLabel": "10/26 – 11/02",
+      "week": "2026-W45",
+      "articleCount": 1,
+      "audio": "assets/2026-W45/audio/seg-00-intro.mp3",
+      "audioDurationSec": 4.416
+    },
+    {
+      "kind": "article",
+      "index": 0,
+      "from": 164,
+      "duration": 785,
+      "articleTitle": "CleanYourTV 手機 APP 搜不到電視、無法連線怎麼辦？改用 AI Agent 幫 Chromecast 4K、小米盒子、安博盒子去廣告與極簡化實測教學！",
+      "headline": "電視盒子AI去廣告教學",
+      "tag": "AI工具",
+      "link": "https://mobileai.net/2026/10/28/cleanyourtv-ai/",
+      "image": "assets/2026-W45/img/img-01.jpg",
+      "kenburns": {
+        "fromScale": 1.1785734472237526,
+        "toScale": 1.0558502760576085,
+        "fromX": -0.2999993259552866,
+        "fromY": 0.22299816748127343,
+        "toX": -0.2417654683906585,
+        "toY": 0.3918419874832034
+      },
+      "audio": "assets/2026-W45/audio/seg-01.mp3",
+      "audioDurationSec": 24.864,
+      "captions": [
+        {
+          "text": "CleanYourTV搜不到電視",
+          "from": 6,
+          "duration": 100
+        },
+        {
+          "text": "無線偵錯埠號會亂跳導致無法連線",
+          "from": 106,
+          "duration": 94
+        },
+        {
+          "text": "改用付費AI Agent協助",
+          "from": 200,
+          "duration": 88
+        },
+        {
+          "text": "先在電視開啟開發人員與USB偵錯",
+          "from": 288,
+          "duration": 100
+        },
+        {
+          "text": "取得IP或配對碼交給AI",
+          "from": 388,
+          "duration": 75
+        },
+        {
+          "text": "它就能連線幫電視盒子去廣告並簡化",
+          "from": 463,
+          "duration": 100
+        },
+        {
+          "text": "介面",
+          "from": 563,
+          "duration": 13
+        },
+        {
+          "text": "優化約需20到30分鐘",
+          "from": 576,
+          "duration": 69
+        },
+        {
+          "text": "完成後操作更順暢",
+          "from": 645,
+          "duration": 50
+        },
+        {
+          "text": "還能加入自訂功能",
+          "from": 695,
+          "duration": 50
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "from": 949,
+      "duration": 196,
+      "headlines": [
+        "電視盒子AI去廣告教學"
+      ],
+      "site": "mobileai.net",
+      "audio": "assets/2026-W45/audio/seg-02-outro.mp3",
+      "audioDurationSec": 4.968
+    }
+  ],
+  "sfx": [
+    {
+      "name": "impact",
+      "atFrame": 18,
+      "volume": 0.5
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 164,
+      "volume": 0.4
+    },
+    {
+      "name": "riser",
+      "atFrame": 904,
+      "volume": 0.2
+    },
+    {
+      "name": "impact",
+      "atFrame": 949,
+      "volume": 0.4
+    }
+  ],
+  "seed": 207605214
+}

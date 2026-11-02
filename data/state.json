@@ -3,9 +3,10 @@
     "https://mobileai.net/?p=123128",
     "https://mobileai.net/?p=123141",
     "https://mobileai.net/?p=123156",
-    "https://mobileai.net/?p=123176"
+    "https://mobileai.net/?p=123176",
+    "https://mobileai.net/?p=123193"
   ],
-  "updatedAt": "2026-10-26T05:49:35.713Z",
+  "updatedAt": "2026-11-02T07:06:06.328Z",
   "weeks": [
     {
       "week": "2026-W43",
@@ -16,6 +17,11 @@
       "week": "2026-W44",
       "articles": 4,
       "video": "output/weekly-2026-W44.mp4"
+    },
+    {
+      "week": "2026-W45",
+      "articles": 1,
+      "video": "output/weekly-2026-W45.mp4"
     }
   ]
 }

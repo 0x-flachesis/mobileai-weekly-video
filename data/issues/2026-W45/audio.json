@@ -1,0 +1,24 @@
+{
+  "week": "2026-W45",
+  "provider": "edge",
+  "items": [
+    {
+      "key": "intro",
+      "text": "mobileai 週報：AI Agent 教你替電視去廣告",
+      "audio": "assets/2026-W45/audio/seg-00-intro.mp3",
+      "durationSec": 4.416
+    },
+    {
+      "key": "article-0",
+      "text": "CleanYourTV搜不到電視，無線偵錯埠號會亂跳導致無法連線。改用付費AI Agent協助，先在電視開啟開發人員與USB偵錯，取得IP或配對碼交給AI，它就能連線幫電視盒子去廣告並簡化介面，優化約需20到30分鐘，完成後操作更順暢，還能加入自訂功能。",
+      "audio": "assets/2026-W45/audio/seg-01.mp3",
+      "durationSec": 24.864
+    },
+    {
+      "key": "outro",
+      "text": "完整教學請上 mobileai.net，別忘了訂閱每週更新",
+      "audio": "assets/2026-W45/audio/seg-02-outro.mp3",
+      "durationSec": 4.968
+    }
+  ]
+}
