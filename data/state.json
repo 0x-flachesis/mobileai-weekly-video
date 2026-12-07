@@ -6,7 +6,7 @@
     "https://mobileai.net/?p=123176",
     "https://mobileai.net/?p=123193"
   ],
-  "updatedAt": "2026-11-02T07:06:06.328Z",
+  "updatedAt": "2026-12-07T09:18:11.578Z",
   "weeks": [
     {
       "week": "2026-W43",
@@ -22,6 +22,10 @@
       "week": "2026-W45",
       "articles": 1,
       "video": "output/weekly-2026-W45.mp4"
+    },
+    {
+      "week": "2026-W50",
+      "articles": 0
     }
   ]
 }
