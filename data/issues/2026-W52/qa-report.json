@@ -1,0 +1,57 @@
+{
+  "week": "2026-W52",
+  "video": "output/weekly-2026-W52.mp4",
+  "durationSec": 38.4,
+  "fps": 30,
+  "checks": [
+    {
+      "name": "video-exists",
+      "pass": true,
+      "detail": "h264 1920x1080"
+    },
+    {
+      "name": "resolution",
+      "pass": true,
+      "detail": "1920x1080"
+    },
+    {
+      "name": "codec-h264",
+      "pass": true,
+      "detail": "h264"
+    },
+    {
+      "name": "fps-30",
+      "pass": true,
+      "detail": "30.00fps"
+    },
+    {
+      "name": "has-audio",
+      "pass": true,
+      "detail": "aac"
+    },
+    {
+      "name": "duration-min",
+      "pass": true,
+      "detail": "38.4s"
+    },
+    {
+      "name": "duration-max",
+      "pass": true,
+      "detail": "38.4s"
+    },
+    {
+      "name": "duration-matches-storyboard",
+      "pass": true,
+      "detail": "mp4 38.4s vs storyboard 38.4s"
+    }
+  ],
+  "failedCount": 0,
+  "qaFrames": [
+    "out/qa/2026-W52/frame-00-0039.png",
+    "out/qa/2026-W52/frame-00-0138.png",
+    "out/qa/2026-W52/frame-01-0345.png",
+    "out/qa/2026-W52/frame-01-0714.png",
+    "out/qa/2026-W52/frame-02-0979.png",
+    "out/qa/2026-W52/frame-02-1087.png"
+  ]
+}

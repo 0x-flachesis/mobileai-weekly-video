@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "week": "2026-W52",
+  "dateISO": "2026-12-21",
+  "dateLabel": "12/14 – 12/21",
+  "title": "mobileai 週報 2026-W52",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalFrames": 1152,
+  "bgm": {
+    "src": "bgm/bgm-focus-100.mp3",
+    "volume": 0.34,
+    "bpm": 100,
+    "fadeOutFrames": 60
+  },
+  "segments": [
+    {
+      "kind": "intro",
+      "from": 0,
+      "duration": 198,
+      "title": "mobileai 週報",
+      "dateLabel": "12/14 – 12/21",
+      "week": "2026-W52",
+      "articleCount": 1,
+      "audio": "assets/2026-W52/audio/seg-00-intro.mp3",
+      "audioDurationSec": 5.568
+    },
+    {
+      "kind": "article",
+      "index": 0,
+      "from": 198,
+      "duration": 738,
+      "articleTitle": "月付 30 元就能追劇玩遊戲 iCloud+、Apple TV、Apple Arcade 一次擁有！舊用戶原方案升級教學與 Apple Music 精選限制 Q&A",
+      "headline": "月付30元搶iCloud+",
+      "tag": "APP 教學",
+      "link": "https://mobileai.net/2026/12/15/apple-icloud-plus/",
+      "image": "assets/2026-W52/img/img-01.jpg",
+      "kenburns": {
+        "fromScale": 1.1460735961981117,
+        "toScale": 1.043070364431478,
+        "fromX": 0.43130187049973756,
+        "fromY": 0.17203491185791792,
+        "toX": 0.4692296884022653,
+        "toY": 0.1347468799166381
+      },
+      "audio": "assets/2026-W52/audio/seg-01.mp3",
+      "audioDurationSec": 23.664,
+      "captions": [
+        {
+          "text": "iCloud+ 只要月付三十元五",
+          "from": 6,
+          "duration": 89
+        },
+        {
+          "text": "十GB",
+          "from": 95,
+          "duration": 17
+        },
+        {
+          "text": "即解鎖 Apple TV 與 A",
+          "from": 112,
+          "duration": 89
+        },
+        {
+          "text": "rcade",
+          "from": 201,
+          "duration": 28
+        },
+        {
+          "text": "新用戶進入 iPhone 設定點",
+          "from": 229,
+          "duration": 89
+        },
+        {
+          "text": " iCloud 升級選五十GB雙",
+          "from": 318,
+          "duration": 89
+        },
+        {
+          "text": "擊側鍵付費",
+          "from": 407,
+          "duration": 28
+        },
+        {
+          "text": "老用戶重新訂閱退費不重複扣款",
+          "from": 435,
+          "duration": 78
+        },
+        {
+          "text": "Apple Music 精選僅訂",
+          "from": 513,
+          "duration": 89
+        },
+        {
+          "text": "閱會員顯示",
+          "from": 602,
+          "duration": 28
+        },
+        {
+          "text": "三十元即享雲端影音遊戲值得一試",
+          "from": 630,
+          "duration": 80
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "from": 936,
+      "duration": 216,
+      "headlines": [
+        "月付30元搶iCloud+"
+      ],
+      "site": "mobileai.net",
+      "audio": "assets/2026-W52/audio/seg-02-outro.mp3",
+      "audioDurationSec": 6
+    }
+  ],
+  "sfx": [
+    {
+      "name": "impact",
+      "atFrame": 18,
+      "volume": 0.5
+    },
+    {
+      "name": "whoosh",
+      "atFrame": 198,
+      "volume": 0.4
+    },
+    {
+      "name": "riser",
+      "atFrame": 891,
+      "volume": 0.2
+    },
+    {
+      "name": "impact",
+      "atFrame": 936,
+      "volume": 0.4
+    }
+  ],
+  "seed": 109251862
+}

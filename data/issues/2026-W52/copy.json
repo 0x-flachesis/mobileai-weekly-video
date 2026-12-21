@@ -1,0 +1,20 @@
+{
+  "week": "2026-W52",
+  "dateLabel": "12/14 – 12/21",
+  "intro": "mobileai 週報來囉！本週 Apple 一體方案升級重點。",
+  "outro": "完整內容請上 mobileai.net 閱讀，別忘了訂閱追蹤每週更新喔！",
+  "articles": [
+    {
+      "guid": "https://mobileai.net/?p=123314",
+      "title": "月付 30 元就能追劇玩遊戲 iCloud+、Apple TV、Apple Arcade 一次擁有！舊用戶原方案升級教學與 Apple Music 精選限制 Q&A",
+      "link": "https://mobileai.net/2026/12/15/apple-icloud-plus/",
+      "publishedISO": "2026-12-15T06:08:22.000Z",
+      "localImage": "assets/2026-W52/img/img-01.jpg",
+      "copy": {
+        "shortHeadline": "月付30元搶iCloud+",
+        "narration": "iCloud+ 只要月付三十元五十GB，即解鎖 Apple TV 與 Arcade。新用戶進入 iPhone 設定點 iCloud 升級選五十GB雙擊側鍵付費。老用戶重新訂閱退費不重複扣款。Apple Music 精選僅訂閱會員顯示。三十元即享雲端影音遊戲值得一試。",
+        "tag": "APP 教學"
+      }
+    }
+  ]
+}

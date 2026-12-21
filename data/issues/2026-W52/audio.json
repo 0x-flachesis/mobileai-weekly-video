@@ -1,0 +1,24 @@
+{
+  "week": "2026-W52",
+  "provider": "edge",
+  "items": [
+    {
+      "key": "intro",
+      "text": "mobileai 週報來囉！本週 Apple 一體方案升級重點。",
+      "audio": "assets/2026-W52/audio/seg-00-intro.mp3",
+      "durationSec": 5.568
+    },
+    {
+      "key": "article-0",
+      "text": "iCloud+ 只要月付三十元五十GB，即解鎖 Apple TV 與 Arcade。新用戶進入 iPhone 設定點 iCloud 升級選五十GB雙擊側鍵付費。老用戶重新訂閱退費不重複扣款。Apple Music 精選僅訂閱會員顯示。三十元即享雲端影音遊戲值得一試。",
+      "audio": "assets/2026-W52/audio/seg-01.mp3",
+      "durationSec": 23.664
+    },
+    {
+      "key": "outro",
+      "text": "完整內容請上 mobileai.net 閱讀，別忘了訂閱追蹤每週更新喔！",
+      "audio": "assets/2026-W52/audio/seg-02-outro.mp3",
+      "durationSec": 6
+    }
+  ]
+}
